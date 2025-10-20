@@ -27,4 +27,4 @@ git remote add origin git@github.com:Mr-MyDooM/ObsidianVault.git  # or use https
 git branch -M main
 git add .
 git commit -m "Initial encrypted vault commit"
-git push -u origin main
+git push -u origin main --force
